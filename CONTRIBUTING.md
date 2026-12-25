@@ -10,7 +10,7 @@ Thanks for wanting to improve this. Beginners are welcome; that's who it's for.
 ## Rules for new steps
 1. Use only free, public data (Baseball Savant, pybaseball, FanGraphs or Baseball Reference exports). No team or private data.
 2. Follow the format: a short title, where to type it, the code, and a one-line tip.
-3. Run the whole notebook with Kernel > Restart & Run All before submitting, so every step still works in order.
+3. Run the whole notebook with Kernel > Restart Kernel and Run All Cells before submitting, so every step still works in order.
 4. Explain in plain English. Assume the reader has never coded.
 5. If AI helped you write it, say so in your pull request. That's fine; just test it.
 
