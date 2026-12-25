@@ -18,15 +18,15 @@ Every example uses free, public data from [Baseball Savant](https://baseballsava
 
 ## Quick start
 
-1. Install [Anaconda Distribution](https://www.anaconda.com/download) (free for personal use).
+1. Install [Anaconda Distribution](https://www.anaconda.com/download) (free for personal use and for organizations with fewer than 200 people).
 2. Open Anaconda Prompt (Terminal on a Mac) and run:
    ```
-   conda create -n baseball python=3.11 -y
+   conda create -n baseball python=3.12 -y
    conda activate baseball
    pip install pandas numpy matplotlib openpyxl pyarrow pybaseball jupyter ipykernel
    jupyter notebook
    ```
-3. Open `baseball_python_refresher.ipynb` and choose Kernel > Restart & Run All.
+3. Open `baseball_python_refresher.ipynb` and choose Kernel > Restart Kernel and Run All Cells (called Restart & Run All in older versions).
 
 No install? Upload the notebook to [Google Colab](https://colab.research.google.com) and run `!pip install pybaseball` in the first cell.
 
@@ -47,4 +47,4 @@ This is open source, and I'd love help making it better. Fix a mistake, suggest 
 
 Text and guide: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code in the notebook: MIT. See [LICENSE](LICENSE).
 
-Louis G. Messina
+Louis G. Messina · Last checked December 2026
